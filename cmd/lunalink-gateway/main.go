@@ -230,7 +230,7 @@ func drain(n *lunalink.Node, ctx context.Context) {
 var errSkip = fmt.Errorf("skip")
 
 func parseLine(l string, tags map[string]tagCfg) (lunalink.Item, error) {
-	l = strings.TrimSpace(strings.TrimPrefix(l, "﻿"))
+	l = strings.TrimSpace(strings.TrimPrefix(l, string(rune(0xFEFF))))
 	if l == "" || strings.HasPrefix(l, "#") {
 		return lunalink.Item{}, errSkip
 	}
