@@ -26,6 +26,23 @@ Not implemented: LZ4 (the node offers `no-compression`, so a conforming master n
 frames), arrays and blobs (DataTypes 10 to 13), events, browse, historian backfill, `no-crc`,
 `master-delta`, snapshots and subscriptions. A frame with the `Compressed` flag is ignored.
 
+## Install
+
+The library is added to a Go module. In a new project, create the module first:
+
+```
+go mod init example.com/myapp
+go get github.com/lunasoft-llc/lunalink-go@v0.1.0
+```
+
+Then import it as `lunalink "github.com/lunasoft-llc/lunalink-go"`.
+
+The gateway is a program, so it is installed with `go install` (the binary goes to `$(go env GOPATH)/bin`):
+
+```
+go install github.com/lunasoft-llc/lunalink-go/cmd/lunalink-gateway@v0.1.0
+```
+
 ## Library
 
 ```go
