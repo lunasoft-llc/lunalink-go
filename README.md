@@ -1,5 +1,10 @@
 # lunalink-go
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/lunasoft-llc/lunalink-go.svg)](https://pkg.go.dev/github.com/lunasoft-llc/lunalink-go)
+[![Version](https://img.shields.io/github/v/tag/lunasoft-llc/lunalink-go?style=flat-square&label=version)](https://github.com/lunasoft-llc/lunalink-go/releases)
+[![Go](https://img.shields.io/github/go-mod/go-version/lunasoft-llc/lunalink-go?style=flat-square&logo=go)](go.mod)
+[![License: MIT](https://img.shields.io/badge/license-MIT-22c55e?style=flat-square)](LICENSE)
+
 A LunaLink **node** in Go: a library (`github.com/lunasoft-llc/lunalink-go`) and a small static
 gateway binary (`cmd/lunalink-gateway`) for Linux edge devices. It implements protocol
 revision 2.0 as a node (see `docs/PROTOCOL.md` in the LunaLink repository).
